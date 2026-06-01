@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naklon Raster</title>
+</head>
+<body>
+    <h1>Naklon Raster</h1>
+
+    <p>Natančen raster glede naklona, razdeljen na 3 razrede.</p>
+
+    <h2>Opis</h2>
+    <p>
+        Projekt vsebuje rastrske podatke naklona terena,
+        razdeljene v tri kategorije za nadaljnjo GIS analizo.
+    </p>
+
+    <h2>Razredi naklona</h2>
+    <ul>
+        <li>Razred 1 – nizek naklon</li>
+        <li>Razred 2 – srednji naklon</li>
+        <li>Razred 3 – visok naklon</li>
+    </ul>
+
+    <h2>Repozitorij</h2>
+    <p>
+        Podatki so organizirani po mapah in pripravljeni za uporabo v GIS programih.
+    </p>
+</body>
+</html>
